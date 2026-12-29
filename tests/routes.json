@@ -1,0 +1,70 @@
+{
+  "campaign": {
+    "start": {
+      "scenario":"campaign","seed":7,"phase":"play","round":1,
+      "heat":2,"glaze":0,"remaining":3,"swaps":2,"coins":0,
+      "owned":["W1","B","V","E","W2"],"hand":["W1","B","V","E","W2"],
+      "pile":[],"discard":[],"stock":[],"receipts":[],"reason":""
+    },
+    "steps": [
+      {"action":{"type":"play","id":"W1"},"changes":{"heat":5,"remaining":2,"hand":["B","V","E","W2"],"discard":["W1"]}},
+      {"action":{"type":"play","id":"B"},"changes":{"heat":4,"glaze":1,"remaining":1,"hand":["V","E","W2"],"discard":["W1","B"]}},
+      {"action":{"type":"play","id":"E"},"changes":{"heat":6,"remaining":0,"phase":"shop","swaps":0,"coins":5,"hand":[],"discard":[],"stock":["S","P","F","T","M"]}},
+      {"action":{"type":"remove","id":"W1","tx":"cut"},"changes":{"owned":["B","V","E","W2"],"coins":3,"receipts":[{"tx":"cut","type":"remove","id":"W1","cost":2,"round":1}]}},
+      {"action":{"type":"buy","id":"S","tx":"salt"},"changes":{"owned":["B","V","E","W2","S"],"coins":0,"stock":["P","F","T","M"],"receipts":[{"tx":"cut","type":"remove","id":"W1","cost":2,"round":1},{"tx":"salt","type":"buy","id":"S","cost":3,"round":1}]}},
+      {"action":{"type":"next"},"changes":{"round":2,"phase":"play","heat":2,"glaze":0,"remaining":3,"swaps":2,"seed":134,"hand":["V","S","W2","B","E"],"stock":[]}},
+      {"action":{"type":"play","id":"W2"},"changes":{"heat":5,"remaining":2,"hand":["V","S","B","E"],"discard":["W2"]}},
+      {"action":{"type":"play","id":"E"},"changes":{"heat":6,"remaining":1,"hand":["V","S","B"],"discard":["W2","E"]}},
+      {"action":{"type":"play","id":"S"},"changes":{"heat":5,"glaze":2,"remaining":0,"phase":"shop","swaps":0,"coins":5,"hand":[],"discard":[],"stock":["S2","R","G","C"]}},
+      {"action":{"type":"next"},"changes":{"round":3,"phase":"play","heat":2,"glaze":0,"remaining":3,"swaps":2,"seed":41,"hand":["B","S","W2","V","E"],"stock":[]}},
+      {"action":{"type":"play","id":"W2"},"changes":{"heat":5,"remaining":2,"hand":["B","S","V","E"],"discard":["W2"]}},
+      {"action":{"type":"play","id":"S"},"changes":{"heat":4,"glaze":2,"remaining":1,"hand":["B","V","E"],"discard":["W2","S"]}},
+      {"action":{"type":"play","id":"E"},"changes":{"heat":7,"remaining":0,"phase":"won","coins":13,"hand":["B","V"],"discard":["W2","S","E"],"reason":"梅瓶出炉，烧制完成"}}
+    ]
+  },
+  "workshop": {
+    "start": {
+      "scenario":"workshop","seed":7,"phase":"shop","round":2,
+      "heat":5,"glaze":2,"remaining":0,"swaps":0,"coins":5,
+      "owned":["W1","W2","B","V","E"],"hand":[],"pile":[],"discard":[],
+      "stock":["S","P","F"],"receipts":[],"reason":""
+    },
+    "steps": [
+      {"action":{"type":"remove","id":"W1","tx":"a"},"changes":{"owned":["W2","B","V","E"],"coins":3,"receipts":[{"tx":"a","type":"remove","id":"W1","cost":2,"round":2}]}},
+      {"action":{"type":"remove","id":"W1","tx":"a"},"changes":{}},
+      {"action":{"type":"buy","id":"S","tx":"b"},"changes":{"owned":["W2","B","V","E","S"],"coins":0,"stock":["P","F"],"receipts":[{"tx":"a","type":"remove","id":"W1","cost":2,"round":2},{"tx":"b","type":"buy","id":"S","cost":3,"round":2}]}},
+      {"action":{"type":"buy","id":"S","tx":"b"},"changes":{}},
+      {"action":{"type":"buy","id":"F","tx":"c"},"reject":true,"changes":{}},
+      {"action":{"type":"next"},"changes":{"round":3,"phase":"play","heat":2,"glaze":0,"remaining":3,"swaps":2,"seed":36,"hand":["W2","V","E","S","B"],"stock":[]}},
+      {"action":{"type":"play","id":"S"},"reject":true,"changes":{}}
+    ],
+    "win": [
+      {"action":{"type":"play","id":"W2"},"changes":{"heat":5,"remaining":2,"hand":["V","E","S","B"],"discard":["W2"]}},
+      {"action":{"type":"play","id":"S"},"changes":{"heat":4,"glaze":2,"remaining":1,"hand":["V","E","B"],"discard":["W2","S"]}},
+      {"action":{"type":"play","id":"E"},"changes":{"heat":7,"remaining":0,"coins":8,"phase":"won","hand":["V","B"],"discard":["W2","S","E"],"reason":"梅瓶出炉，烧制完成"}}
+    ],
+    "lose": [
+      {"action":{"type":"play","id":"W2"},"changes":{"heat":5,"remaining":2,"hand":["V","E","S","B"],"discard":["W2"]}},
+      {"action":{"type":"play","id":"E"},"changes":{"heat":6,"remaining":1,"hand":["V","S","B"],"discard":["W2","E"]}},
+      {"action":{"type":"play","id":"S"},"changes":{"heat":5,"glaze":2,"remaining":0,"phase":"lost","hand":["V","B"],"discard":["W2","E","S"],"reason":"行动用尽，温度或釉层未达订单要求"}}
+    ]
+  },
+  "shufflesAt7": [
+    {"indices":[],"seed":7},
+    {"indices":[0],"seed":7},
+    {"indices":[1,0],"seed":162},
+    {"indices":[1,2,0],"seed":36},
+    {"indices":[3,1,0,2],"seed":153},
+    {"indices":[1,4,3,0,2],"seed":134}
+  ],
+  "byFirstCard": {
+    "S":{"W2":"-X-----+----","V":"-X--X-XXXXXX","E":"----X-XXX--X","S":"XXXXXXXXXXXX","B":"---XXX--XXXX"},
+    "P":{"W2":"----H-HHH---","V":"---------XXX","E":"-H----H-----","P":"HHH---H-----","B":"---XXX------"},
+    "F":{"W2":"------------","V":"--------XXXX","E":"------------","F":"-----X----X-","B":"---XXX----X-"}
+  },
+  "outcomes": {
+    "S":{"illegal":33,"burnt":0,"lost":26,"won":1},
+    "P":{"illegal":6,"burnt":10,"lost":44,"won":0},
+    "F":{"illegal":10,"burnt":0,"lost":50,"won":0}
+  }
+}

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" stroke-linejoin="round" stroke-linecap="round">
+  <title>抱月瓶 · 松间日出</title>
+  <defs>
+    <linearGradient id="enamel" x2=".28" y2="1"><stop offset="0" stop-color="#17696d"/><stop offset="0.26" stop-color="#d8f3cf"/><stop offset="0.5" stop-color="#68c7b6"/><stop offset="0.76" stop-color="#227784"/><stop offset="1" stop-color="#0b3850"/></linearGradient>
+    <linearGradient id="sheen"><stop stop-color="#dff7ef" stop-opacity=".65"/><stop offset=".2" stop-color="white" stop-opacity=".06"/><stop offset=".58" stop-color="#e2ffff" stop-opacity="0"/><stop offset=".92" stop-color="#080d32" stop-opacity=".38"/><stop offset="1" stop-color="#ffd783" stop-opacity=".9"/></linearGradient>
+    <linearGradient id="gold"><stop stop-color="#aa6435"/><stop offset=".35" stop-color="#fff5a9"/><stop offset=".7" stop-color="#ffbd5a"/><stop offset="1" stop-color="#c37738"/></linearGradient>
+    <path id="clay" d="M99 23Q111 35 108 60C37 78 11 187 99 221L96 231Q128 240 160 231L157 221C245 187 219 78 148 60Q145 35 157 23Z"/>
+    <clipPath id="mask"><use href="#clay"/></clipPath>
+  </defs>
+  <ellipse cx="128" cy="234" rx="78" ry="10" fill="#190d18" opacity=".28"/>
+  <g stroke="url(#gold)" stroke-width="10" fill="none"><path d="M110 41C68 23 61 45 91 74M146 41C188 23 195 45 165 74"/></g>
+  <use href="#clay" fill="url(#enamel)" stroke="#231a28" stroke-width="5"/>
+  <g clip-path="url(#mask)">
+    <circle cx="155" cy="102" r="20" fill="#fd8b53" stroke="#ffe598" stroke-width="3"/>
+    <g fill="none" stroke="#193a52" stroke-width="3"><path d="M83 100q8-3 13 4l7-10m3-5q7-1 9 4l8-9m-6 23q5 0 8 5l7-9"/></g>
+    <g stroke="#ffe5a7" stroke-width="1.4">
+      <path d="M22 132l28-21 40 35 24-19 15 7 35-23 14 3 19-15 33 23v106H29" fill="#31767d"/>
+      <path d="M28 151l16-14 46 16 18-8 32 11 39-23 17 4 41-14v108H36" fill="#16485e"/>
+      <path d="M30 157l52 23 30-19 22 12 15 1 29 12 51-26v80H33Z" fill="#0c2940"/>
+    </g>
+    <g fill="#092634"><path transform="translate(68 182) scale(1.35)" d="M-1 3v-8h-9l6-12h-4l5-10h-3l6-13 5 13H3l5 10H4l6 12H1v8Z"/><path transform="translate(81 190) scale(0.88)" d="M-1 3v-8h-9l6-12h-4l5-10h-3l6-13 5 13H3l5 10H4l6 12H1v8Z"/><path transform="translate(171 186) scale(1.52)" d="M-1 3v-8h-9l6-12h-4l5-10h-3l6-13 5 13H3l5 10H4l6 12H1v8Z"/><path transform="translate(186 191) scale(0.82)" d="M-1 3v-8h-9l6-12h-4l5-10h-3l6-13 5 13H3l5 10H4l6 12H1v8Z"/></g>
+    <path d="M104 151h12m6 8h9m13 1h14m1-26h15m-71 57h22m-18 6h4m12-2h15m2-52h4" fill="none" stroke="#efc478" stroke-width="1.8"/>
+    <path d="M102 47Q128 55 154 47M103 52Q128 60 153 52M77 217Q128 228 179 217M79 224Q128 235 177 224" fill="none" stroke="url(#gold)" stroke-width="2.8"/>
+    <use href="#clay" fill="url(#sheen)"/>
+  </g>
+  <use href="#clay" fill="none" stroke="#f4d28c" stroke-width="2"/>
+  <ellipse cx="128" cy="23" rx="29" ry="7" fill="#194556" stroke="url(#gold)" stroke-width="4"/>
+  <path d="M62 131q2-18 12-26" fill="none" stroke="white" stroke-width="6" opacity=".76"/>
+  <circle cx="80" cy="96" r="3" fill="#ffffdc"/>
+</svg>

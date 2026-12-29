@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>窑变手记 · 三维交互验收</title>
+<link rel="icon" href="/assets/vessels/03.svg">
+<style>
+*{box-sizing:border-box}
+:root{font:16px/1.55 "Microsoft YaHei",system-ui,sans-serif;color:#22302b;background:#f6efde;--line:#d9ceb4;--ink:#163c38;--light:#fffaf0;--rust:#a33b22}
+body{margin:0}
+header{background:var(--ink);color:var(--light);border-bottom:3px solid #c4a56b}
+.wrap{width:min(1630px,94%);margin:auto}
+header .wrap,.buttons,.top,.summary{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header .wrap{min-height:92px}
+h1,h2,p{margin:0}h1{font:700 30px/1.4 SimSun,serif;letter-spacing:.12em;color:#f4d695}
+header small{padding-left:18px;border-left:1px solid #9c9b74;font-size:17px}
+a{margin-left:auto;color:inherit;text-underline-offset:6px}
+main{padding:24px 0 48px}
+.summary{padding:15px 20px;background:var(--light);border-left:5px solid #bd8238;margin-bottom:24px}
+#verdict{font-size:22px;letter-spacing:.04em;color:#785221}
+#note{font-size:15px;flex:1 1 300px;overflow-wrap:anywhere}
+#count{font-size:17px;font-variant-numeric:tabular-nums}
+body[data-result=pass] .summary{border-color:#247055}
+body[data-result=pass] #verdict,.ok{color:#186446}
+body[data-result=fail] .summary{border-color:var(--rust)}
+body[data-result=fail] #verdict,.bad{color:var(--rust)}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.06fr);gap:28px}
+.top{min-height:46px;margin-bottom:12px;justify-content:space-between;gap:8px}
+h2{font-size:19px;color:var(--ink)}
+.buttons{gap:6px}
+button{font:inherit;font-size:14px;font-weight:500;padding:8px 12px;cursor:pointer;border:1px solid var(--ink);background:transparent;color:var(--ink);border-radius:5px}
+button[aria-pressed=true]{color:#fff7e2;background:var(--ink)}
+button:disabled{opacity:.62;cursor:wait}
+button:focus-visible,a:focus-visible{outline:3px solid #db8b44;outline-offset:3px}
+#stage{overflow:hidden;position:relative;margin:auto;background:#261d1c;border-radius:7px;box-shadow:0 2px 10px #4d31152b}
+iframe{display:block;transform-origin:top left;border:0}
+body[data-result=running] iframe{pointer-events:none}
+.guide{padding-top:18px;font-size:15px;color:#564f42}
+.guide p+p{margin-top:9px}
+strong{color:var(--ink)}
+#report{background:var(--light);border:1px solid var(--line);border-radius:7px;overflow:hidden}
+table{border-collapse:collapse;table-layout:fixed;width:100%;text-align:left;font-size:14px}
+th,td{padding:10px 12px;overflow-wrap:anywhere;vertical-align:top}
+th{font-weight:600;color:#f8edce;background:var(--ink)}
+th:first-child{width:30%}th:last-child{width:13%}
+td{border-top:1px solid var(--line)}
+tbody tr:first-child td{border:none}
+td:first-child{font-weight:600}
+td small{display:block;color:#877355;font-size:12px;letter-spacing:.04em}
+td:nth-child(2),td:nth-child(3){font-variant-numeric:tabular-nums;white-space:pre-wrap}
+td:last-child{font-weight:700}
+tr.fail{background:#ffead8}
+.aside{position:sticky;top:18px;align-self:start}
+#suite{color:#745e3d;font-size:14px}
+@media(max-width:1120px){
+ .grid{grid-template-columns:minmax(0,1fr)}.aside{position:static}
+ #stage{max-width:840px}.wrap{width:min(94%,880px)}
+}
+@media(max-width:640px){
+ header .wrap{min-height:70px;gap:8px}h1{font-size:22px}header small{padding-left:9px;font-size:14px}
+ a{font-size:13px}main{padding:14px 0}.summary{gap:5px 16px;padding:12px;margin-bottom:15px}
+ #note{order:3;font-size:14px}#count{font-size:15px}
+ table{font-size:13px}th,td{padding:8px 5px}
+ th:first-child{width:29%}th:last-child{width:12%}
+ .buttons{width:100%}button{flex:1}
+}
+</style>
+<body data-result="running">
+<header><div class="wrap"><h1>窑变手记</h1><small>三维交互验收</small><a href="/reference/" target="_blank" rel="noopener">打开游戏 ↗</a></div></header>
+<main class="wrap">
+  <section class="summary" role="status" aria-live="polite">
+    <strong id="verdict">准备中</strong><p id="note">等待同源游戏与三维牌桌就绪。</p><span id="count">已通过 0 项</span>
+  </section>
+  <div class="grid">
+    <section class="aside">
+      <div class="top">
+        <h2>实机画面</h2>
+        <div class="buttons" aria-label="选择尺寸并重新测试">
+          <button data-size="desktop" aria-pressed="true" disabled>重测 1440 × 900</button>
+          <button data-size="mobile" aria-pressed="false" disabled>重测 390 × 844</button>
+        </div>
+      </div>
+      <div id="stage"><iframe title="窑变手记参考成品" src="/reference/" width="1440" height="900" inert></iframe></div>
+      <div class="guide">
+        <p><strong>R04　构筑与洗回</strong>　从 5 枚钱、种子 7 开始。移除 W1，买入 S，复发交易请求，再跨堆抽五张。对照牌号、余额和洗回后的种子。</p>
+        <p><strong>R05　选牌与出炉</strong>　点按投影牌心，核对射线命中和数字键选择。先试非法青盐，再分别打出 W2 → S → E 与 W2 → E → S。第二条分支应烧制失败。</p>
+        <p>两种尺寸都在同源游戏内派发点击与键盘事件。窄屏项检查小尺寸布局下的选牌，触屏手势需另行试玩。通过后可在画面内接手第三炉。重测会重置这里的牌局。</p>
+      </div>
+    </section>
+    <section>
+      <div class="top"><h2>逐步对照</h2><span id="suite">种子 7 · 首处偏差即停</span></div>
+      <div id="report">
+        <table aria-label="验收结果">
+          <thead><tr><th>步骤</th><th>期望</th><th>实值</th><th>判定</th></tr></thead>
+          <tbody id="steps"></tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+</main>
+<script type="module" src="./browser.mjs"></script>
+</body>
+</html>

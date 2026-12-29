@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>窑变手记 · 三炉烧造</title>
+<link rel="icon" href="../assets/vessels/01.svg"><link rel="stylesheet" href="./style.css">
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+<body>
+<header>
+ <h1><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 30v-9Q4 9 20 8Q36 9 36 21v9M10 30v-8Q10 15 20 14Q30 15 30 22v8M3 34h34M15 20h10L23 23Q31 31 20 31Q9 31 17 23Z"/></svg>窑变手记</h1>
+ <div id="progress"></div>
+ <nav><span id="money"></span><button data-open="rules">玩法</button><button data-open="book">手记</button><button data-open="new">重开</button></nav>
+</header>
+<main>
+ <section id="scene">
+  <div id="readings"></div>
+  <div id="order"></div>
+ </section>
+ <section id="bar"><span id="left"></span><span id="tip" role="status">点窑中…</span><button id="back" title="撤回一步 (←)">↶ 回退</button><button id="ahead" title="重放一步 (→)">重放 ↷</button></section>
+ <section id="table"><div id="srhand"></div></section>
+ <section id="actions"><button id="pile" data-open="deck"></button><button id="swap">换牌</button><button id="play" class="gold">打 出</button><button id="discard" data-open="deck"></button></section>
+ <article id="overlay" hidden></article>
+</main>
+<dialog><button class="close" title="关闭" autofocus>×</button><div id="info"></div></dialog>
+<script type="module" src="./main.mjs"></script></body></html>

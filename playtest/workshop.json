@@ -1,0 +1,28 @@
+{
+  "scenario": "workshop",
+  "seed": 7,
+  "phase": "shop",
+  "round": 2,
+  "heat": 5,
+  "glaze": 2,
+  "remaining": 0,
+  "swaps": 0,
+  "coins": 5,
+  "owned": [
+    "W1",
+    "W2",
+    "B",
+    "V",
+    "E"
+  ],
+  "hand": [],
+  "pile": [],
+  "discard": [],
+  "stock": [
+    "S",
+    "P",
+    "F"
+  ],
+  "receipts": [],
+  "reason": ""
+}

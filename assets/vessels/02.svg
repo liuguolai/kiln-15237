@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" stroke-linejoin="round" stroke-linecap="round">
+  <title>莲口盏 · 初绽</title>
+  <defs>
+    <linearGradient id="enamel" x2=".28" y2="1"><stop offset="0" stop-color="#fffdec"/><stop offset="0.26" stop-color="#ffe8c1"/><stop offset="0.5" stop-color="#ec846f"/><stop offset="0.76" stop-color="#b53d52"/><stop offset="1" stop-color="#66223f"/></linearGradient>
+    <linearGradient id="sheen"><stop stop-color="#dff7ef" stop-opacity=".65"/><stop offset=".2" stop-color="white" stop-opacity=".06"/><stop offset=".58" stop-color="#e2ffff" stop-opacity="0"/><stop offset=".92" stop-color="#080d32" stop-opacity=".38"/><stop offset="1" stop-color="#ffd783" stop-opacity=".9"/></linearGradient>
+    <linearGradient id="gold"><stop stop-color="#aa6435"/><stop offset=".35" stop-color="#fff5a9"/><stop offset=".7" stop-color="#ffbd5a"/><stop offset="1" stop-color="#c37738"/></linearGradient>
+    <path id="clay" d="M15 79C27 157 59 172 106 183Q118 211 95 222L95 232Q128 241 161 232L161 222Q138 211 150 183C197 172 229 157 241 79Q234 100 207 90Q188 82 164 101Q148 112 128 100Q108 112 92 101Q68 82 49 90Q22 100 15 79Z"/>
+    <clipPath id="mask"><use href="#clay"/></clipPath>
+  </defs>
+  <ellipse cx="128" cy="234" rx="78" ry="10" fill="#190d18" opacity=".28"/>
+  <path d="M15 79Q24 48 43 63Q63 48 84 52Q101 60 117 47Q127 35 140 48Q157 60 177 52Q195 48 211 63Q233 50 241 79Q234 100 207 90Q188 82 164 101Q148 112 128 100Q108 112 92 101Q68 82 49 90Q22 100 15 79Z" fill="url(#enamel)" stroke="#322038" stroke-width="6"/><path d="M15 79Q24 48 43 63Q63 48 84 52Q101 60 117 47Q127 35 140 48Q157 60 177 52Q195 48 211 63Q233 50 241 79Q234 100 207 90Q188 82 164 101Q148 112 128 100Q108 112 92 101Q68 82 49 90Q22 100 15 79Z" fill="none" stroke="#fce59b" stroke-width="3"/>
+  <path d="M43 65Q43 78 59 86M107 57Q93 76 104 92M148 57Q162 77 152 91M211 65Q211 78 195 86" stroke="#ffe8ac" fill="none" stroke-width="4"/>
+  <use href="#clay" fill="url(#enamel)" stroke="#231a28" stroke-width="5"/>
+  <g clip-path="url(#mask)">
+    <g transform="translate(32 170) rotate(18)"><path d="M0 8Q-36-14 0-78Q36-14 0 8Z" fill="#ee736a" stroke="#ffeda9" stroke-width="2"/><path d="M0 14Q-26-5 0-50Q26-5 0 14Z" fill="#b33553" stroke="#ffd584" stroke-width="2"/><circle cy="-30" r="3.2" fill="#ffe89f"/></g>
+    <g transform="translate(64 180) rotate(12)"><path d="M0 8Q-36-14 0-78Q36-14 0 8Z" fill="#ee736a" stroke="#ffeda9" stroke-width="2"/><path d="M0 14Q-26-5 0-50Q26-5 0 14Z" fill="#b33553" stroke="#ffd584" stroke-width="2"/><circle cy="-30" r="3.2" fill="#ffe89f"/></g>
+    <g transform="translate(96 186) rotate(6)"><path d="M0 8Q-36-14 0-78Q36-14 0 8Z" fill="#ee736a" stroke="#ffeda9" stroke-width="2"/><path d="M0 14Q-26-5 0-50Q26-5 0 14Z" fill="#b33553" stroke="#ffd584" stroke-width="2"/><circle cy="-30" r="3.2" fill="#ffe89f"/></g>
+    <g transform="translate(128 188) rotate(0)"><path d="M0 8Q-36-14 0-78Q36-14 0 8Z" fill="#ee736a" stroke="#ffeda9" stroke-width="2"/><path d="M0 14Q-26-5 0-50Q26-5 0 14Z" fill="#b33553" stroke="#ffd584" stroke-width="2"/><circle cy="-30" r="3.2" fill="#ffe89f"/></g>
+    <g transform="translate(160 186) rotate(-6)"><path d="M0 8Q-36-14 0-78Q36-14 0 8Z" fill="#ee736a" stroke="#ffeda9" stroke-width="2"/><path d="M0 14Q-26-5 0-50Q26-5 0 14Z" fill="#b33553" stroke="#ffd584" stroke-width="2"/><circle cy="-30" r="3.2" fill="#ffe89f"/></g>
+    <g transform="translate(192 180) rotate(-12)"><path d="M0 8Q-36-14 0-78Q36-14 0 8Z" fill="#ee736a" stroke="#ffeda9" stroke-width="2"/><path d="M0 14Q-26-5 0-50Q26-5 0 14Z" fill="#b33553" stroke="#ffd584" stroke-width="2"/><circle cy="-30" r="3.2" fill="#ffe89f"/></g>
+    <g transform="translate(224 170) rotate(-18)"><path d="M0 8Q-36-14 0-78Q36-14 0 8Z" fill="#ee736a" stroke="#ffeda9" stroke-width="2"/><path d="M0 14Q-26-5 0-50Q26-5 0 14Z" fill="#b33553" stroke="#ffd584" stroke-width="2"/><circle cy="-30" r="3.2" fill="#ffe89f"/></g>
+    <path d="M102 191Q128 197 154 191M92 222Q128 231 164 222" stroke="#ffdf8f" fill="none" stroke-width="4"/>
+    <use href="#clay" fill="url(#sheen)"/>
+  </g>
+  <use href="#clay" fill="none" stroke="#f4d28c" stroke-width="2"/>
+  <path d="M23 84Q32 98 52 91Q68 85 89 101" fill="none" stroke="#fff2c8" stroke-width="4"/>
+</svg>

@@ -1,0 +1,38 @@
+{
+  "cards": {
+    "W": {"name":"添柴","cost":2,"desc":"温+3"},
+    "B": {"name":"薄釉","cost":1,"desc":"温−1，釉+1"},
+    "V": {"name":"降温","cost":1,"desc":"温−2"},
+    "E": {"name":"余烬","cost":2,"desc":"升温量=1+当前釉层数"},
+    "S": {"name":"青盐","cost":3,"desc":"温4至6时，温−1釉+2"},
+    "P": {"name":"松枝","cost":2,"desc":"温+4"},
+    "F": {"name":"贝粉","cost":1,"desc":"釉+1"},
+    "T": {"name":"陶土","cost":3,"desc":"温+1，釉+1"},
+    "M": {"name":"木炭","cost":2,"desc":"温+2"},
+    "R": {"name":"细雨","cost":2,"desc":"温−3，釉+1"},
+    "G": {"name":"金砂","cost":3,"desc":"有釉时，温+1釉+1"},
+    "C": {"name":"铜绿","cost":3,"desc":"温≥5时，釉+2"}
+  },
+  "orders": [
+    {"name":"抱月瓶","heat":6,"glaze":1,"reward":5},
+    {"name":"莲口盏","heat":5,"glaze":2,"reward":5},
+    {"name":"梅瓶","heat":7,"glaze":2,"reward":8}
+  ],
+  "limits": {
+    "startHeat":2, "startGlaze":0, "maxHeat":8, "actions":3, "swaps":2,
+    "hand":5, "minOwned":3, "removeCost":2
+  },
+  "random": {
+    "seeds":[7,42,99], "multiplier":17, "increment":43, "modulus":251
+  },
+  "campaign": {
+    "owned":["W1","B","V","E","W2"],
+    "shops":[["S","P","F","T","M"],["S","R","G","C"]]
+  },
+  "workshop": {
+    "round":2, "coins":5,
+    "owned":["W1","W2","B","V","E"],
+    "stock":["S","P","F"],
+    "pilePriority":["W1","W2","V"]
+  }
+}
